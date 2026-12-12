@@ -1,4 +1,7 @@
 # Jellyfin for Samsung Smart TV with Orsay OS
+
+[Development plan for seeking during transcoded playback](docs/transcoded-seeking.md)
+
 This is a version of Jellyfin for Samsung Smart TV produced before 2014.
 The models concerned are using Orsay OS, a legacy operating system that is no more supported.
 Apps and OS updates are no more available but the system is still customizable using the developer account.
